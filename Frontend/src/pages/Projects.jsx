@@ -3,7 +3,7 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import "./Projects.css";
 
-// PRAMOD'S ACTUAL PROJECTS
+// PRAMOD'S PROJECTS
 const projects = [
   {
     id: 1,
@@ -25,6 +25,29 @@ const projects = [
     theme: "sky",
     github:
       "https://github.com/pramodpachpute/vaishavi-aqua-services",
+    demo: "",
+  },
+  {
+    id: 2,
+    title: "Personal Portfolio Website",
+    category: "Frontend",
+    type: "Frontend Web Application",
+    description:
+      "Designed and developed a responsive personal portfolio website using React.js, JavaScript and CSS. Showcases my profile, education, technical skills, projects and contact information with a modern and user-friendly interface.",
+    technologies: [
+      "React.js",
+      "JavaScript",
+      "HTML5",
+      "CSS3",
+      "React Router",
+      "EmailJS",
+      "Git",
+      "GitHub",
+    ],
+    icon: "💼",
+    theme: "coral",
+    github:
+      "https://github.com/pramodpachpute/Pramod-Portfolio",
     demo: "",
   },
 ];
@@ -92,7 +115,7 @@ function ProjectCard({ project }) {
             </a>
           ) : (
             <span className="project-link-unavailable">
-              GitHub coming soon
+              GitHub 
             </span>
           )}
 
@@ -107,7 +130,7 @@ function ProjectCard({ project }) {
             </a>
           ) : (
             <span className="project-demo-unavailable">
-              Live Demo coming soon
+              Live Demo On Github
             </span>
           )}
         </div>
@@ -143,8 +166,9 @@ function Projects() {
 
           <p>
             Explore my software development work,
-            including full-stack applications built
-            using Java, Spring Boot, React.js and MySQL.
+            including full-stack applications and
+            responsive frontend projects built using
+            modern web technologies.
           </p>
         </div>
       </section>
@@ -163,9 +187,9 @@ function Projects() {
             </h2>
 
             <p>
-              Here is my full-stack development project,
-              showcasing my practical experience with
-              frontend, backend and database integration.
+              Explore my projects showcasing practical
+              experience in frontend development,
+              backend integration and database management.
             </p>
           </div>
 
@@ -247,7 +271,7 @@ function Projects() {
               <h3>Develop</h3>
               <p>
                 Build frontend components, develop
-                Spring Boot APIs and integrate MySQL.
+                backend APIs and integrate databases.
               </p>
             </div>
 

@@ -96,6 +96,7 @@
   border-radius: 50px;
   font-weight: 700;
   font-size: 14px;
+  cursor: pointer;
   transition: 0.3s ease;
 }
 
@@ -177,6 +178,18 @@
 
 .theme-sand {
   background: linear-gradient(135deg, #fff0d8, #e8c39d);
+}
+
+/* NEW PORTFOLIO PROJECT THEME */
+
+.theme-coral {
+  background:
+    radial-gradient(
+      circle at 80% 20%,
+      rgba(255, 255, 255, 0.55),
+      transparent 35%
+    ),
+    linear-gradient(135deg, #ffe0d5, #f5a394);
 }
 
 .project-visual-top {
@@ -273,6 +286,7 @@
 
 .project-card-content h3 {
   font-size: 22px;
+  line-height: 1.4;
   margin-bottom: 14px;
   color: #382f35;
 }
@@ -301,6 +315,8 @@
   font-weight: 700;
 }
 
+/* PROJECT ACTIONS */
+
 .project-card-actions {
   display: flex;
   align-items: center;
@@ -319,6 +335,7 @@
   border-radius: 30px;
   font-size: 12px;
   font-weight: 800;
+  text-decoration: none;
   transition: 0.3s ease;
 }
 
@@ -329,6 +346,7 @@
 
 .project-github-btn:hover {
   background: #ffe0d4;
+  transform: translateY(-2px);
 }
 
 .project-demo-btn {
@@ -338,6 +356,7 @@
 
 .project-demo-btn:hover {
   background: var(--coral-dark);
+  transform: translateY(-2px);
 }
 
 .project-link-unavailable,
@@ -455,6 +474,7 @@
   background: var(--coral);
   color: white;
   font-weight: 700;
+  text-decoration: none;
   transition: 0.3s ease;
 }
 
@@ -464,6 +484,16 @@
   box-shadow: var(--shadow);
 }
 
+/* KEYBOARD ACCESSIBILITY */
+
+.project-filter-btn:focus-visible,
+.project-github-btn:focus-visible,
+.project-demo-btn:focus-visible,
+.projects-cta-btn:focus-visible {
+  outline: 3px solid var(--coral-dark);
+  outline-offset: 4px;
+}
+
 /* ANIMATIONS */
 
 @keyframes projectReveal {
@@ -471,6 +501,7 @@
     opacity: 0;
     transform: translateY(20px);
   }
+
   to {
     opacity: 1;
     transform: translateY(0);
@@ -570,5 +601,11 @@
   .project-demo-btn,
   .projects-cta-btn {
     transition: none;
+  }
+
+  .project-card:hover,
+  .process-card:hover,
+  .projects-cta-btn:hover {
+    transform: none;
   }
 }

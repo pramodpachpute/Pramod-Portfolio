@@ -6,11 +6,14 @@ import "./Home.css";
 function Home() {
   return (
     <div className="home-page">
+
+      {/* HERO SECTION */}
       <section className="hero-section">
         <div className="container hero-container">
 
           {/* LEFT CONTENT */}
           <div className="hero-content">
+
             <div className="hero-badge">
               <span className="status-dot"></span>
               Welcome to my portfolio
@@ -27,24 +30,27 @@ function Home() {
 
             <div className="hero-role">
               <span className="role-line"></span>
-              <h2>MCA Student | Java Full-Stack Developer</h2>
+              <h2>MCA Student | Aspiring Java Full-Stack Developer</h2>
             </div>
 
             <p className="hero-description">
               I'm Pramod Pachpute, an MCA student at
-              Indira University, passionate about software
-              development and creating meaningful digital
-              solutions.
+              Indira University, Pune, passionate about
+              software development and creating practical,
+              user-friendly digital solutions.
             </p>
 
             <p className="hero-description-secondary">
-              Skilled in Java, Spring Boot, React.js,
+              I work with Java, Spring Boot, React.js,
               Angular, MySQL and REST APIs. I enjoy
-              building practical applications and
-              continuously improving my development skills.
+              developing applications, solving programming
+              challenges and continuously strengthening
+              my technical skills.
             </p>
 
+            {/* ACTION BUTTONS */}
             <div className="hero-actions">
+
               <Link
                 to="/projects"
                 className="hero-primary-btn"
@@ -60,17 +66,20 @@ function Home() {
                 Let's Connect
                 <span aria-hidden="true">→</span>
               </Link>
+
             </div>
 
             <div className="hero-bottom-info">
               <span className="info-icon" aria-hidden="true">
                 ✦
               </span>
+
               <p>
-                Open to learning, collaboration
-                and new opportunities.
+                Open to entry-level opportunities,
+                collaboration and continuous learning.
               </p>
             </div>
+
           </div>
 
           {/* RIGHT VISUAL */}
@@ -83,19 +92,12 @@ function Home() {
               <div className="hero-profile-card">
                 <div className="hero-profile-inner">
 
-                  {/* YOUR PROFILE PHOTO */}
+                  {/* PROFILE PHOTO */}
                   <div className="hero-avatar">
                     <img
                       src={profilePhoto}
-                      alt="Pramod Pachpute - MCA Student and Java Full-Stack Developer"
-                      style={{
-                        width: "100%",
-                        height: "100%",
-                        objectFit: "cover",
-                        objectPosition: "center top",
-                        borderRadius: "inherit",
-                        display: "block"
-                      }}
+                      alt="Pramod Pachpute"
+                      className="hero-profile-image"
                     />
                   </div>
 
@@ -103,21 +105,26 @@ function Home() {
                     <span className="caption-dot"></span>
                     Passionate Developer. Problem Solver.
                   </div>
+
                 </div>
               </div>
 
+              {/* FLOATING CARD 1 */}
               <div className="floating-card floating-card-top">
                 <span className="floating-icon">✦</span>
+
                 <div>
                   <strong>Creative Thinker</strong>
                   <small>Ideas into reality</small>
                 </div>
               </div>
 
+              {/* FLOATING CARD 2 */}
               <div className="floating-card floating-card-bottom">
                 <span className="floating-icon code-icon">
                   {"</>"}
                 </span>
+
                 <div>
                   <strong>Code & Create</strong>
                   <small>Building with passion</small>
@@ -147,7 +154,7 @@ function Home() {
 
           <div className="intro-strip-item">
             <span>02</span>
-            <p>Java Full-Stack Developer</p>
+            <p>Java & Web Development</p>
           </div>
 
           <div className="intro-strip-divider"></div>
@@ -177,22 +184,29 @@ function Home() {
           </div>
 
           <div className="about-preview-text">
+
             <p>
-              I am passionate about building software
-              applications using Java, Spring Boot and
-              modern frontend technologies. I enjoy
-              solving problems, learning new technologies
-              and developing real-world projects.
+              I am an MCA student interested in building
+              software applications using Java, Spring Boot
+              and modern frontend technologies. I enjoy
+              working on practical projects, exploring
+              new technologies and improving my
+              problem-solving abilities.
             </p>
 
-            <Link to="/about" className="about-preview-link">
+            <Link
+              to="/about"
+              className="about-preview-link"
+            >
               More About Me
               <span aria-hidden="true">↗</span>
             </Link>
+
           </div>
 
         </div>
       </section>
+
     </div>
   );
 }

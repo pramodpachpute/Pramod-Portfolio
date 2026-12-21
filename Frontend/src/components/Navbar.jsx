@@ -15,15 +15,20 @@ function Navbar() {
 
   const closeMenu = () => setMenuOpen(false);
 
+  const toggleMenu = () => {
+    setMenuOpen((prev) => !prev);
+  };
+
   return (
     <header className="site-header">
-      <nav className="navbar container">
+      <nav className="navbar container" aria-label="Main navigation">
 
         {/* Logo */}
         <Link
           to="/"
           className="nav-logo"
           onClick={closeMenu}
+          aria-label="Pramod home"
         >
           Pramod<span>.</span>
         </Link>
@@ -35,7 +40,7 @@ function Navbar() {
           aria-label={menuOpen ? "Close menu" : "Open menu"}
           aria-expanded={menuOpen}
           aria-controls="primary-navigation"
-          onClick={() => setMenuOpen(!menuOpen)}
+          onClick={toggleMenu}
         >
           <span className={menuOpen ? "bar bar1 active" : "bar"} />
           <span className={menuOpen ? "bar bar2 active" : "bar"} />

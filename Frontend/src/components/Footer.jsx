@@ -8,17 +8,17 @@ function Footer() {
   return (
     <footer className="footer">
       <div className="container">
-
         <div className="footer-top">
+
           <div className="footer-brand">
             <Link to="/" className="footer-logo">
               Pramod<span>.</span>
             </Link>
 
             <p>
-              MCA Student passionate about
-              building responsive web applications
-              and meaningful digital experiences.
+              MCA Student and aspiring Frontend Developer
+              passionate about creating responsive,
+              user-friendly and modern web experiences.
             </p>
           </div>
 
@@ -33,21 +33,23 @@ function Footer() {
 
           <div className="footer-connect">
             <h3>Let's Connect</h3>
+
             <p>
-              Interested in working together or
-              have an opportunity in mind?
-              I'd love to hear from you.
+              Looking for a motivated developer or
+              interested in collaboration?
+              Feel free to get in touch.
             </p>
 
             <Link to="/contact" className="footer-btn">
               Get in Touch ↗
             </Link>
           </div>
+
         </div>
 
         <div className="footer-bottom">
           <p>
-            © {year} Pramod Ajinath Pachpute.
+            © {year} Pramod Pachpute.
             All rights reserved.
           </p>
 
@@ -55,7 +57,6 @@ function Footer() {
             Made with <span>♥</span> using React
           </p>
         </div>
-
       </div>
     </footer>
   );

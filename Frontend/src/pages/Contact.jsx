@@ -1,20 +1,21 @@
 
 import { useState } from "react";
+import emailjs from "@emailjs/browser";
 import "./Contact.css";
 
-// Pramod's professional contact details
+// EmailJS configuration
+const EMAILJS_SERVICE_ID = "service_4ig34rl";
+const EMAILJS_TEMPLATE_ID = "template_50pipxi";
+const EMAILJS_PUBLIC_KEY = "QrHKO7kP-RFHc_HOT";
+
+// Contact details
 const contactDetails = {
   email: "pramodpachpute05@gmail.com",
   phone: "9765959805",
   location: "Thergaon, Pune - 411033",
   github: "https://github.com/pramodpachpute",
-  linkedin: "",
+  linkedin: "https://www.linkedin.com/in/pramod-pachpute/",
 };
-
-// Backend integration
-const BACKEND_ENABLED = true;
-
-const API_URL = "http://localhost:8080/api/contact";
 
 const initialForm = {
   name: "",
@@ -99,6 +100,7 @@ function Contact() {
     const { name, value } = event.target;
 
     const updated = { ...formData, [name]: value };
+
     setFormData(updated);
     setSubmitStatus("");
 
@@ -122,6 +124,7 @@ function Contact() {
     event.preventDefault();
 
     const validationErrors = validateForm(formData);
+
     setErrors(validationErrors);
 
     setTouched({
@@ -136,38 +139,30 @@ function Contact() {
       return;
     }
 
-    if (!BACKEND_ENABLED) {
-      setSubmitStatus("preview");
-      return;
-    }
-
     setIsSubmitting(true);
     setSubmitStatus("");
 
     try {
-      const response = await fetch(API_URL, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-        },
-        body: JSON.stringify({
-          name: formData.name.trim(),
-          email: formData.email.trim(),
-          subject: formData.subject.trim(),
-          message: formData.message.trim(),
-        }),
-      });
+      const templateParams = {
+        from_name: formData.name.trim(),
+        reply_to: formData.email.trim(),
+        subject: formData.subject.trim(),
+        message: formData.message.trim(),
+      };
 
-      if (!response.ok) {
-        throw new Error("Failed to send message.");
-      }
+      await emailjs.send(
+        EMAILJS_SERVICE_ID,
+        EMAILJS_TEMPLATE_ID,
+        templateParams,
+        EMAILJS_PUBLIC_KEY
+      );
 
       setSubmitStatus("success");
       setFormData(initialForm);
       setErrors({});
       setTouched({});
     } catch (error) {
-      console.error("Contact form error:", error);
+      console.error("EmailJS contact form error:", error);
       setSubmitStatus("error");
     } finally {
       setIsSubmitting(false);
@@ -220,7 +215,6 @@ function Contact() {
 
             <div className="contact-info-cards">
 
-              {/* EMAIL */}
               <div className="contact-info-card">
                 <div className="contact-info-icon" aria-hidden="true">
                   ✉
@@ -233,7 +227,6 @@ function Contact() {
                 </div>
               </div>
 
-              {/* PHONE */}
               <div className="contact-info-card">
                 <div className="contact-info-icon" aria-hidden="true">
                   ☎
@@ -246,7 +239,6 @@ function Contact() {
                 </div>
               </div>
 
-              {/* LOCATION */}
               <div className="contact-info-card">
                 <div className="contact-info-icon" aria-hidden="true">
                   ◉
@@ -257,7 +249,6 @@ function Contact() {
                 </div>
               </div>
 
-              {/* OPPORTUNITIES */}
               <div className="contact-info-card">
                 <div className="contact-info-icon" aria-hidden="true">
                   ♡
@@ -344,15 +335,14 @@ function Contact() {
                       }
                     />
 
-                    {touched[field.name] &&
-                      errors[field.name] && (
-                        <span
-                          id={`contact-${field.name}-error`}
-                          className="contact-error"
-                        >
-                          {errors[field.name]}
-                        </span>
-                      )}
+                    {touched[field.name] && errors[field.name] && (
+                      <span
+                        id={`contact-${field.name}-error`}
+                        className="contact-error"
+                      >
+                        {errors[field.name]}
+                      </span>
+                    )}
                   </div>
                 ))}
 
@@ -406,9 +396,7 @@ function Contact() {
               >
                 {isSubmitting
                   ? "Sending Message..."
-                  : BACKEND_ENABLED
-                  ? "Send Message ↗"
-                  : "Validate Message ↗"}
+                  : "Send Message ↗"}
               </button>
 
               <div className="contact-form-status" aria-live="polite">
@@ -419,22 +407,17 @@ function Contact() {
                   </p>
                 )}
 
-                {submitStatus === "preview" && (
-                  <p className="contact-status-preview">
-                    Your message passed validation!
-                    It has not been sent yet.
-                  </p>
-                )}
-
                 {submitStatus === "success" && (
                   <p className="contact-status-success">
-                    Your message was submitted successfully!
+                    Your message has been sent successfully!
+                    Thank you for contacting me.
                   </p>
                 )}
 
                 {submitStatus === "error" && (
                   <p className="contact-status-error">
-                    Something went wrong. Please try again later.
+                    Unable to send your message.
+                    Please check your connection and try again.
                   </p>
                 )}
 

@@ -1,6 +1,10 @@
 
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap');
 
+/* =====================================
+   GLOBAL THEME - PEACH & CORAL
+===================================== */
+
 :root {
   font-family: 'DM Sans', sans-serif;
   color: #302b32;
@@ -19,7 +23,13 @@
   --shadow: 0 12px 35px rgba(188, 98, 78, 0.10);
 }
 
-* {
+/* =====================================
+   RESET
+===================================== */
+
+*,
+*::before,
+*::after {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
@@ -27,26 +37,48 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 85px;
 }
 
 body {
   min-width: 320px;
   min-height: 100vh;
+  overflow-x: hidden;
   background: var(--cream);
   color: var(--text);
+  font-family: 'DM Sans', sans-serif;
   -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
 }
 
-h1, h2, h3, h4 {
+/* =====================================
+   TYPOGRAPHY
+===================================== */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   font-family: 'Outfit', sans-serif;
+  color: var(--text);
+}
+
+p {
+  line-height: 1.7;
 }
 
 a {
-  text-decoration: none;
   color: inherit;
+  text-decoration: none;
 }
 
-button, input, textarea {
+button,
+input,
+textarea,
+select {
   font: inherit;
 }
 
@@ -54,11 +86,22 @@ button {
   cursor: pointer;
 }
 
-img {
+img,
+picture,
+video,
+canvas,
+svg {
   max-width: 100%;
+}
+
+img {
   height: auto;
   display: block;
 }
+
+/* =====================================
+   MAIN LAYOUT
+===================================== */
 
 #root {
   min-height: 100vh;
@@ -80,16 +123,26 @@ main {
   padding: 90px 0;
 }
 
+/* =====================================
+   BUTTONS
+===================================== */
+
 .btn-primary {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  gap: 8px;
   padding: 14px 28px;
+  border: none;
   border-radius: 50px;
   background: var(--coral);
-  color: white;
+  color: var(--white);
   font-weight: 700;
-  transition: 0.3s ease;
+  text-decoration: none;
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
 }
 
 .btn-primary:hover {
@@ -98,10 +151,27 @@ main {
   box-shadow: var(--shadow);
 }
 
+/* =====================================
+   TEXT SELECTION
+===================================== */
+
+::selection {
+  background: var(--peach);
+  color: var(--text);
+}
+
+/* =====================================
+   ACCESSIBILITY
+===================================== */
+
 :focus-visible {
   outline: 3px solid var(--coral-dark);
   outline-offset: 3px;
 }
+
+/* =====================================
+   TABLET & MOBILE
+===================================== */
 
 @media (max-width: 768px) {
   .section {
@@ -113,10 +183,17 @@ main {
   }
 }
 
+/* =====================================
+   REDUCED MOTION
+===================================== */
+
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
+  *,
+  *::before,
+  *::after {
     scroll-behavior: auto !important;
     animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
 }

@@ -2,7 +2,7 @@
 import { Link } from "react-router-dom";
 import "./Skills.css";
 
-// PRAMOD'S TECHNICAL SKILLS
+// TECHNICAL SKILLS
 const skillCategories = [
   {
     id: "frontend",
@@ -10,7 +10,7 @@ const skillCategories = [
     icon: "🎨",
     title: "Frontend Development",
     description:
-      "Building responsive and user-friendly web interfaces using modern frontend technologies.",
+      "Creating responsive and user-friendly web interfaces using modern frontend technologies.",
     skills: [
       { name: "HTML5", symbol: "H", color: "#E76F51" },
       { name: "CSS3", symbol: "C", color: "#4188CF" },
@@ -25,7 +25,7 @@ const skillCategories = [
     icon: "⚙️",
     title: "Programming & Backend",
     description:
-      "Developing backend applications and understanding object-oriented programming concepts.",
+      "Building programming fundamentals and exploring backend development with Java and related technologies.",
     skills: [
       { name: "Java", symbol: "J", color: "#D77956" },
       { name: "Python", symbol: "PY", color: "#74A65A" },
@@ -40,7 +40,7 @@ const skillCategories = [
     icon: "🗄️",
     title: "Database Management",
     description:
-      "Working with relational databases, SQL queries and database integration.",
+      "Understanding relational databases, writing SQL queries and working with database operations.",
     skills: [
       { name: "SQL", symbol: "SQL", color: "#5386B6" },
       { name: "MySQL", symbol: "DB", color: "#4D94A3" },
@@ -55,7 +55,7 @@ const skillCategories = [
     icon: "🛠️",
     title: "Developer Tools",
     description:
-      "Using development and testing tools to build, manage and test applications.",
+      "Using development, version control and API testing tools during application development.",
     skills: [
       { name: "IntelliJ IDEA", symbol: "IJ", color: "#388BC4" },
       { name: "VS Code", symbol: "VS", color: "#388BC4" },
@@ -72,26 +72,25 @@ const learningItems = [
     icon: "☕",
     title: "Java & Spring Boot",
     description:
-      "Improving Java programming, backend development and RESTful API implementation.",
+      "Strengthening Java programming, backend development and RESTful API implementation.",
   },
   {
     icon: "🅰️",
     title: "Angular Development",
     description:
-      "Learning Angular fundamentals, components, services and frontend development.",
+      "Exploring Angular fundamentals, components, services and frontend application development.",
   },
   {
     icon: "🔗",
     title: "Full-Stack Integration",
     description:
-      "Connecting React interfaces with Spring Boot APIs and relational databases.",
+      "Practising how React interfaces connect with Spring Boot APIs and relational databases.",
   },
 ];
 
 function Skills() {
   return (
     <div className="skills-page">
-
       {/* PAGE HERO */}
       <section className="skills-hero">
         <div className="container">
@@ -104,9 +103,9 @@ function Skills() {
           </h1>
 
           <p>
-            My technical skills, development tools and
-            technologies that I use while building
-            applications and growing as a software developer.
+            My technical knowledge, development tools and
+            technologies that I use while building applications
+            and growing as an MCA student and aspiring developer.
           </p>
 
           <div className="skills-hero-decoration" aria-hidden="true">
@@ -120,7 +119,6 @@ function Skills() {
       {/* SKILL CATEGORIES */}
       <section className="skills-categories-section">
         <div className="container">
-
           <div className="skills-section-heading">
             <span className="skills-section-tag">
               WHAT I WORK WITH
@@ -131,9 +129,9 @@ function Skills() {
             </h2>
 
             <p>
-              From frontend development to backend
-              programming and database management,
-              here are the technologies in my skill set.
+              Explore the technologies and tools I use across
+              frontend development, programming, database
+              management and application development.
             </p>
           </div>
 
@@ -188,7 +186,6 @@ function Skills() {
       {/* LEARNING JOURNEY */}
       <section className="skills-learning-section">
         <div className="container">
-
           <div className="skills-section-heading">
             <span className="skills-section-tag">
               ALWAYS IMPROVING
@@ -199,9 +196,9 @@ function Skills() {
             </h2>
 
             <p>
-              I believe learning never stops.
-              These are the areas I'm focusing on
-              to strengthen my development skills.
+              Continuous learning is an important part of my
+              development journey. These are the areas I am
+              currently focusing on.
             </p>
           </div>
 
@@ -232,7 +229,6 @@ function Skills() {
       {/* PERSONAL APPROACH */}
       <section className="skills-approach-section">
         <div className="container skills-approach-grid">
-
           <div className="skills-approach-visual">
             <div className="skills-code-card">
               <div className="code-card-header">
@@ -276,11 +272,17 @@ function Skills() {
               </div>
             </div>
 
-            <span className="approach-sparkle sparkle-a" aria-hidden="true">
+            <span
+              className="approach-sparkle sparkle-a"
+              aria-hidden="true"
+            >
               ✳
             </span>
 
-            <span className="approach-sparkle sparkle-b" aria-hidden="true">
+            <span
+              className="approach-sparkle sparkle-b"
+              aria-hidden="true"
+            >
               ✦
             </span>
           </div>
@@ -295,17 +297,16 @@ function Skills() {
             </h2>
 
             <p>
-              I enjoy turning technical concepts into
-              practical applications. Working on projects
-              helps me understand how frontend, backend
-              and database technologies work together.
+              I enjoy turning technical concepts into practical
+              applications. Working on projects helps me understand
+              how frontend, backend and database technologies
+              work together.
             </p>
 
             <p>
-              My focus is on improving programming
-              logic, writing cleaner code, developing
-              REST APIs and becoming a confident
-              full-stack developer.
+              My focus is on strengthening programming logic,
+              writing cleaner code, developing REST APIs and
+              growing as a full-stack developer.
             </p>
 
             <Link to="/projects" className="skills-project-link">
@@ -320,7 +321,6 @@ function Skills() {
       <section className="skills-cta-section">
         <div className="container">
           <div className="skills-cta-card">
-
             <span className="skills-section-tag">
               LET'S BUILD SOMETHING
             </span>
@@ -330,18 +330,16 @@ function Skills() {
             </h2>
 
             <p>
-              I'm excited to learn, collaborate and
-              explore opportunities in software development.
+              I'm excited to learn, collaborate and explore
+              opportunities in software development.
             </p>
 
             <Link to="/contact" className="skills-cta-button">
               Get in Touch ↗
             </Link>
-
           </div>
         </div>
       </section>
-
     </div>
   );
 }

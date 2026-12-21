@@ -113,6 +113,15 @@
   background: #ffe8df;
   border: 0;
   border-radius: 12px;
+  cursor: pointer;
+}
+
+.menu-toggle:focus-visible,
+.nav-link:focus-visible,
+.nav-contact-btn:focus-visible,
+.nav-logo:focus-visible {
+  outline: 3px solid var(--coral-dark);
+  outline-offset: 4px;
 }
 
 .bar {

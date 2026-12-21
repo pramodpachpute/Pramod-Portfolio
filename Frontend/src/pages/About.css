@@ -1,12 +1,16 @@
 
-/* ABOUT PAGE */
+/* ========================================
+   ABOUT PAGE
+======================================== */
 
 .about-page {
   width: 100%;
   overflow: hidden;
 }
 
-/* PAGE HERO */
+/* ========================================
+   PAGE HERO
+======================================== */
 
 .about-hero {
   padding: 105px 0 100px;
@@ -52,7 +56,9 @@
   line-height: 1.9;
 }
 
-/* MY STORY */
+/* ========================================
+   MY STORY
+======================================== */
 
 .about-story {
   padding: 115px 0;
@@ -88,19 +94,18 @@
   align-items: center;
 }
 
+/* PROFILE IMAGE */
+
 .about-avatar {
   width: 58%;
   aspect-ratio: 1;
+  height: auto;
   border-radius: 50%;
   background: rgba(255, 255, 255, 0.65);
   border: 5px solid rgba(255, 255, 255, 0.5);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-family: "Outfit", sans-serif;
-  font-size: clamp(65px, 9vw, 110px);
-  font-weight: 800;
-  color: #d47b6d;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
 }
 
 .about-portrait-caption {
@@ -127,6 +132,7 @@
   border-radius: 16px;
   box-shadow: var(--shadow);
   animation: aboutFloat 5s ease-in-out infinite;
+  z-index: 2;
 }
 
 .about-floating-note > span {
@@ -186,9 +192,16 @@
 .about-text-link {
   color: #c4675d;
   font-weight: 700;
+  transition: color 0.3s ease;
 }
 
-/* SECTION HEADINGS */
+.about-text-link:hover {
+  color: var(--coral-dark);
+}
+
+/* ========================================
+   SECTION HEADINGS
+======================================== */
 
 .about-section-heading {
   text-align: center;
@@ -207,7 +220,9 @@
   color: var(--muted);
 }
 
-/* EDUCATION */
+/* ========================================
+   EDUCATION
+======================================== */
 
 .about-education {
   padding: 105px 0;
@@ -280,7 +295,9 @@
   line-height: 1.8;
 }
 
-/* INTERESTS */
+/* ========================================
+   INTERESTS
+======================================== */
 
 .about-interests {
   padding: 110px 0;
@@ -330,7 +347,9 @@
   color: var(--muted);
 }
 
-/* CAREER OBJECTIVE */
+/* ========================================
+   CAREER OBJECTIVE
+======================================== */
 
 .about-career {
   padding: 35px 0 110px;
@@ -374,18 +393,24 @@
   color: #74646a;
 }
 
-/* ANIMATIONS */
+/* ========================================
+   ANIMATIONS
+======================================== */
 
 @keyframes aboutFloat {
-  0%, 100% {
+  0%,
+  100% {
     transform: translateY(0);
   }
+
   50% {
     transform: translateY(-12px);
   }
 }
 
-/* TABLET */
+/* ========================================
+   TABLET RESPONSIVE
+======================================== */
 
 @media (max-width: 1024px) {
   .about-story-grid {
@@ -401,7 +426,9 @@
   }
 }
 
-/* MOBILE */
+/* ========================================
+   MOBILE RESPONSIVE
+======================================== */
 
 @media (max-width: 768px) {
   .about-hero {
@@ -448,7 +475,9 @@
   }
 }
 
-/* SMALL MOBILE */
+/* ========================================
+   SMALL MOBILE
+======================================== */
 
 @media (max-width: 480px) {
   .about-hero p {
@@ -503,12 +532,17 @@
   }
 }
 
+/* ========================================
+   ACCESSIBILITY
+======================================== */
+
 @media (prefers-reduced-motion: reduce) {
   .about-floating-note {
     animation: none;
   }
 
   .about-main-btn,
+  .about-text-link,
   .education-card,
   .interest-card {
     transition: none;
