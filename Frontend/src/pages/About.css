@@ -1,0 +1,516 @@
+
+/* ABOUT PAGE */
+
+.about-page {
+  width: 100%;
+  overflow: hidden;
+}
+
+/* PAGE HERO */
+
+.about-hero {
+  padding: 105px 0 100px;
+  text-align: center;
+  background:
+    radial-gradient(
+      circle at 10% 20%,
+      rgba(255, 216, 200, 0.7),
+      transparent 35%
+    ),
+    linear-gradient(135deg, #fffaf6, #ffece4);
+}
+
+.about-eyebrow,
+.about-section-tag {
+  display: inline-block;
+  color: #c96c61;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2.5px;
+  margin-bottom: 18px;
+}
+
+.about-hero h1 {
+  font-size: clamp(38px, 5vw, 66px);
+  letter-spacing: -2px;
+  line-height: 1.2;
+  margin-bottom: 22px;
+}
+
+.about-hero h1 span,
+.about-story-content h2 span,
+.about-section-heading h2 span,
+.career-card h2 span {
+  color: var(--coral);
+}
+
+.about-hero p {
+  max-width: 650px;
+  margin: auto;
+  font-size: 17px;
+  color: var(--muted);
+  line-height: 1.9;
+}
+
+/* MY STORY */
+
+.about-story {
+  padding: 115px 0;
+  background: #fffdfb;
+}
+
+.about-story-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  align-items: center;
+  gap: 100px;
+}
+
+.about-portrait-area {
+  position: relative;
+  min-width: 0;
+}
+
+.about-portrait {
+  aspect-ratio: 0.9;
+  border-radius: 46% 46% 28% 28%;
+  background: linear-gradient(
+    145deg,
+    #ffd4c4,
+    #f5a092,
+    #fce5d9
+  );
+  padding: 12px;
+  box-shadow: 0 25px 60px rgba(191, 104, 85, 0.15);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.about-avatar {
+  width: 58%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.65);
+  border: 5px solid rgba(255, 255, 255, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Outfit", sans-serif;
+  font-size: clamp(65px, 9vw, 110px);
+  font-weight: 800;
+  color: #d47b6d;
+}
+
+.about-portrait-caption {
+  margin-top: 25px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #874e49;
+  text-align: center;
+}
+
+.about-portrait-caption span {
+  margin-right: 7px;
+}
+
+.about-floating-note {
+  position: absolute;
+  right: -35px;
+  bottom: 12%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 20px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  animation: aboutFloat 5s ease-in-out infinite;
+}
+
+.about-floating-note > span {
+  font-size: 30px;
+  color: var(--coral);
+}
+
+.about-floating-note strong {
+  display: block;
+  font-size: 13px;
+}
+
+.about-floating-note small {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.about-story-content h2 {
+  font-size: clamp(36px, 4vw, 54px);
+  margin-bottom: 25px;
+}
+
+.about-story-content p {
+  font-size: 16px;
+  line-height: 1.95;
+  color: var(--muted);
+  margin-bottom: 16px;
+}
+
+.about-story-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 32px;
+}
+
+.about-main-btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  padding: 15px 28px;
+  background: var(--coral);
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+  border-radius: 50px;
+  transition: 0.3s ease;
+}
+
+.about-main-btn:hover {
+  background: var(--coral-dark);
+  transform: translateY(-3px);
+  box-shadow: var(--shadow);
+}
+
+.about-text-link {
+  color: #c4675d;
+  font-weight: 700;
+}
+
+/* SECTION HEADINGS */
+
+.about-section-heading {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.about-section-heading h2 {
+  font-size: clamp(34px, 4vw, 50px);
+  margin-bottom: 15px;
+}
+
+.about-section-heading p {
+  max-width: 600px;
+  margin: auto;
+  line-height: 1.8;
+  color: var(--muted);
+}
+
+/* EDUCATION */
+
+.about-education {
+  padding: 105px 0;
+  background: #fff4ee;
+}
+
+.education-timeline {
+  max-width: 780px;
+  margin: auto;
+}
+
+.education-item {
+  display: flex;
+  gap: 25px;
+  align-items: flex-start;
+}
+
+.education-marker {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background: #ffe0d4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  flex-shrink: 0;
+}
+
+.education-card {
+  flex: 1;
+  min-width: 0;
+  padding: 35px;
+  background: #fff;
+  border: 1px solid #f8ddd2;
+  border-radius: 22px;
+  box-shadow: var(--shadow);
+  transition: 0.3s ease;
+}
+
+.education-card:hover {
+  transform: translateY(-5px);
+}
+
+.education-label {
+  display: inline-block;
+  background: #fff0e9;
+  color: #c66a5e;
+  padding: 7px 14px;
+  border-radius: 30px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+}
+
+.education-card h3 {
+  font-size: 23px;
+  margin-bottom: 10px;
+}
+
+.education-card h4 {
+  font-size: 16px;
+  color: #d1796c;
+  margin-bottom: 15px;
+}
+
+.education-card p {
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+/* INTERESTS */
+
+.about-interests {
+  padding: 110px 0;
+  background: #fffdfb;
+}
+
+.interests-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.interest-card {
+  background: #fff8f4;
+  padding: 32px 25px;
+  border: 1px solid #f9e1d7;
+  border-radius: 22px;
+  transition: 0.3s ease;
+}
+
+.interest-card:hover {
+  transform: translateY(-8px);
+  background: white;
+  box-shadow: var(--shadow);
+}
+
+.interest-icon {
+  width: 58px;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 17px;
+  background: #ffe5da;
+  font-size: 27px;
+  margin-bottom: 25px;
+}
+
+.interest-card h3 {
+  font-size: 19px;
+  margin-bottom: 12px;
+}
+
+.interest-card p {
+  font-size: 14px;
+  line-height: 1.8;
+  color: var(--muted);
+}
+
+/* CAREER OBJECTIVE */
+
+.about-career {
+  padding: 35px 0 110px;
+  background: #fffdfb;
+}
+
+.career-card {
+  position: relative;
+  overflow: hidden;
+  padding: 75px 10%;
+  text-align: center;
+  border-radius: 30px;
+  background: linear-gradient(
+    135deg,
+    #ffe5d8,
+    #fff1e8,
+    #ffd9cb
+  );
+}
+
+.career-decoration {
+  position: absolute;
+  top: -45px;
+  right: 5%;
+  font-size: 180px;
+  color: rgba(244, 124, 112, 0.13);
+  pointer-events: none;
+}
+
+.career-card h2 {
+  font-size: clamp(34px, 4vw, 50px);
+  margin-bottom: 22px;
+}
+
+.career-card p {
+  position: relative;
+  max-width: 680px;
+  margin: 0 auto 30px;
+  font-size: 16px;
+  line-height: 2;
+  color: #74646a;
+}
+
+/* ANIMATIONS */
+
+@keyframes aboutFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+/* TABLET */
+
+@media (max-width: 1024px) {
+  .about-story-grid {
+    gap: 50px;
+  }
+
+  .interests-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .about-floating-note {
+    right: -10px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+  .about-hero {
+    padding: 75px 0;
+  }
+
+  .about-hero h1 {
+    font-size: clamp(36px, 8vw, 50px);
+  }
+
+  .about-story {
+    padding: 75px 0;
+  }
+
+  .about-story-grid {
+    grid-template-columns: 1fr;
+    gap: 60px;
+  }
+
+  .about-portrait-area {
+    width: min(100%, 380px);
+    margin: auto;
+  }
+
+  .about-story-content {
+    text-align: center;
+  }
+
+  .about-story-actions {
+    justify-content: center;
+  }
+
+  .about-education,
+  .about-interests {
+    padding: 75px 0;
+  }
+
+  .about-career {
+    padding-bottom: 75px;
+  }
+
+  .career-card {
+    padding: 55px 7%;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 480px) {
+  .about-hero p {
+    font-size: 14px;
+  }
+
+  .about-portrait-area {
+    width: 90%;
+  }
+
+  .about-floating-note {
+    right: -5%;
+    padding: 10px;
+  }
+
+  .about-floating-note strong {
+    font-size: 11px;
+  }
+
+  .about-floating-note small {
+    font-size: 10px;
+  }
+
+  .education-item {
+    gap: 12px;
+  }
+
+  .education-marker {
+    width: 42px;
+    height: 42px;
+    font-size: 20px;
+  }
+
+  .education-card {
+    padding: 22px;
+  }
+
+  .education-card h3 {
+    font-size: 19px;
+  }
+
+  .interests-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .career-card {
+    border-radius: 22px;
+  }
+
+  .career-card p {
+    font-size: 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .about-floating-note {
+    animation: none;
+  }
+
+  .about-main-btn,
+  .education-card,
+  .interest-card {
+    transition: none;
+  }
+}
